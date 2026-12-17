@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import brandLogo from '@/assets/tingxuan-logo.svg'
 import { copy } from '@/copy'
 import { useUiStore } from '@/stores/ui'
 
@@ -29,23 +30,8 @@ const currentLabel = computed(() => nav.find((item) => isActive.value(item.to))?
   >
     <div class="page-wrap flex h-full items-center justify-between gap-6">
       <!-- Brand -->
-      <RouterLink to="/" class="group flex shrink-0 items-center gap-2.5" :aria-label="header.ariaHome">
-        <span
-          class="grid h-8 w-8 place-items-center rounded-[7px] bg-ink transition-transform duration-300 group-hover:-rotate-6"
-        >
-          <svg width="17" height="17" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M9 23V9" stroke="#fff" stroke-width="3" stroke-linecap="round" />
-            <path d="M23 23V9" stroke="#fff" stroke-width="3" stroke-linecap="round" />
-            <path d="M9 16h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity="0.4" />
-            <circle cx="16" cy="16" r="2.8" fill="#fff" />
-          </svg>
-        </span>
-        <span class="flex items-baseline gap-1.5">
-          <span class="text-[15px] font-semibold tracking-[-0.01em] text-ink">{{ brand.name }}</span>
-          <span class="hidden text-[10px] font-medium tracking-[0.16em] text-faint sm:inline">{{
-            brand.nameEn
-          }}</span>
-        </span>
+      <RouterLink to="/" class="flex shrink-0 items-center" :aria-label="header.ariaHome">
+        <img :src="brandLogo" alt="" width="284" height="96" class="h-10 w-auto sm:h-11" />
       </RouterLink>
 
       <!-- Desktop nav -->

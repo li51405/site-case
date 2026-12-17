@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
+import brandLogo from '@/assets/tingxuan-logo.svg'
 import { copy } from '@/copy'
 
 const { t } = useI18n()
@@ -14,18 +15,8 @@ const footer = copy.brand.footer
       <div class="grid gap-10 lg:grid-cols-[1.4fr_repeat(3,minmax(0,1fr))]">
         <!-- Brand -->
         <div v-reveal>
-          <div class="hidden items-center gap-2.5 lg:flex">
-            <span class="grid h-8 w-8 place-items-center rounded-[7px] bg-ink">
-              <svg width="17" height="17" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                <path d="M9 23V9" stroke="#fff" stroke-width="3" stroke-linecap="round" />
-                <path d="M23 23V9" stroke="#fff" stroke-width="3" stroke-linecap="round" />
-                <path d="M9 16h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity="0.4" />
-                <circle cx="16" cy="16" r="2.8" fill="#fff" />
-              </svg>
-            </span>
-            <span class="text-[15px] font-semibold text-ink">{{ brand.name }}</span>
-          </div>
-          <p class="max-w-[300px] text-[12.5px] leading-relaxed text-muted lg:mt-4">
+          <img :src="brandLogo" :alt="brand.name" width="284" height="96" class="h-10 w-auto" />
+          <p class="mt-3 max-w-[300px] text-[12.5px] leading-relaxed text-muted lg:mt-4">
             {{ t('brand.footer.about', { slogan: brand.slogan, since: brand.since }) }}
           </p>
           <div
