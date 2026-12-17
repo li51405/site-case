@@ -31,7 +31,7 @@ const currentLabel = computed(() => nav.find((item) => isActive.value(item.to))?
     <div class="page-wrap flex h-full items-center justify-between gap-6">
       <!-- Brand -->
       <RouterLink to="/" class="flex shrink-0 items-center" :aria-label="header.ariaHome">
-        <img :src="brandLogo" alt="" width="284" height="96" class="h-10 w-auto sm:h-11" />
+        <img :src="brandLogo" alt="" width="272" height="96" class="h-10 w-auto sm:h-11" />
       </RouterLink>
 
       <!-- Desktop nav -->

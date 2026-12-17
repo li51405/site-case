@@ -15,7 +15,7 @@ const footer = copy.brand.footer
       <div class="grid gap-10 lg:grid-cols-[1.4fr_repeat(3,minmax(0,1fr))]">
         <!-- Brand -->
         <div v-reveal>
-          <img :src="brandLogo" :alt="brand.name" width="284" height="96" class="h-10 w-auto" />
+          <img :src="brandLogo" :alt="brand.name" width="272" height="96" class="h-10 w-auto" />
           <p class="mt-3 max-w-[300px] text-[12.5px] leading-relaxed text-muted lg:mt-4">
             {{ t('brand.footer.about', { slogan: brand.slogan, since: brand.since }) }}
           </p>
