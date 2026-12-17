@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="廷宣科技">
-<title>廷宣科技</title>
-<rect width="96" height="96" rx="21" fill="#18202B"/><g transform="translate(7.68 7.68) scale(.84)"><path fill="#FFFFFF" d="M9 47V27Q9 24 11 22L22 11Q24 9 27 9H56Q59 9 61 11L71 21H30Q28 21 27 22L22 27Q21 28 21 30V61L11 51Q9 49 9 47Z"/><path fill="#FFFFFF" d="M9 47V27Q9 24 11 22L22 11Q24 9 27 9H56Q59 9 61 11L71 21H30Q28 21 27 22L22 27Q21 28 21 30V61L11 51Q9 49 9 47Z" transform="rotate(180 48 48)"/><path fill="#82B1FF" d="M45.5 32.5Q48 30 50.5 32.5L63.5 45.5Q66 48 63.5 50.5L50.5 63.5Q48 66 45.5 63.5L32.5 50.5Q30 48 32.5 45.5Z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="廷宣科技"><title>廷宣科技</title><rect width="96" height="96" rx="19" fill="#18202B"/><g transform="translate(8.4 8.4) scale(.825)"><path fill="#FFFFFF" d="M10 33H44L27 55L49 75H91L79 88H44L10 57L21 45H3Z"/><path fill="#82B1FF" d="M42 8H91L82 21H65V55L52 68V21H31Z"/></g></svg>
